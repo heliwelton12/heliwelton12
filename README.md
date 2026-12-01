@@ -177,25 +177,29 @@ Também funciona como projeto prático de Front-end e construção da minha iden
 <h4>Cactus Burguer</h4>
 
 <img src="https://img.shields.io/badge/REAL%20%E2%80%A2%20ONLINE-22C55E?style=flat-square" alt="Projeto real publicado" />
+<img src="https://img.shields.io/badge/V1.0.3-F59E0B?style=flat-square" alt="Versão 1.0.3" />
 
 <br><br>
 
-Cardápio digital desenvolvido para facilitar o atendimento e a realização de pedidos.
+Cardápio digital responsivo desenvolvido para uma hamburgueria real, com 58 produtos, personalização e pedidos de delivery ou retirada pelo WhatsApp.
 
-Permite personalizar produtos, utilizar carrinho e enviar o pedido organizado diretamente pelo WhatsApp.
+Inclui o Cactchô, mascote interativo animado com Rive, sugestões de acompanhamentos e comanda digital em PNG.
 
 <br><br>
 
 <strong>Destaques</strong>
 
 <ul>
-<li>Mobile first</li>
-<li>Carrinho</li>
-<li>WhatsApp</li>
+<li>React, Vite e Rive</li>
+<li>Mobile first e checkout pelo WhatsApp</li>
+<li>Comanda digital e hospedagem no Cloudflare Pages</li>
 </ul>
 
-<a href="https://cactus-burguer.cactusburguer.chatgpt.site/">
+<a href="https://cactusburguer.pages.dev/">
   <img src="https://img.shields.io/badge/VER%20ONLINE-16A34A?style=flat-square&logo=googlechrome&logoColor=white" alt="Acessar Cactus Burguer" />
+</a>
+<a href="https://github.com/heliwelton12/cactus-burguer">
+  <img src="https://img.shields.io/badge/REPOSIT%C3%93RIO-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório Cactus Burguer" />
 </a>
 
 </td>
