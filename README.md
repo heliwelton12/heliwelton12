@@ -177,11 +177,11 @@ Também funciona como projeto prático de Front-end e construção da minha iden
 <h4>Cactus Burguer</h4>
 
 <img src="https://img.shields.io/badge/REAL%20%E2%80%A2%20ONLINE-22C55E?style=flat-square" alt="Projeto real publicado" />
-<img src="https://img.shields.io/badge/V1.0.3-F59E0B?style=flat-square" alt="Versão 1.0.3" />
+<img src="https://img.shields.io/badge/V1.0.4-F59E0B?style=flat-square" alt="Versão 1.0.4" />
 
 <br><br>
 
-Cardápio digital responsivo desenvolvido para uma hamburgueria real, com 58 produtos, personalização e pedidos de delivery ou retirada pelo WhatsApp.
+Cardápio digital responsivo desenvolvido para uma hamburgueria real, com 59 produtos em 8 categorias, personalização e pedidos de delivery ou retirada pelo WhatsApp.
 
 Inclui o Cactchô, mascote interativo animado com Rive, sugestões de acompanhamentos e comanda digital em PNG.
 
@@ -193,6 +193,7 @@ Inclui o Cactchô, mascote interativo animado com Rive, sugestões de acompanham
 <li>React, Vite e Rive</li>
 <li>Mobile first e checkout pelo WhatsApp</li>
 <li>Comanda digital e hospedagem no Cloudflare Pages</li>
+<li>58 testes automatizados aprovados</li>
 </ul>
 
 <a href="https://cactusburguer.pages.dev/">
