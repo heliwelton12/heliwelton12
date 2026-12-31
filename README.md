@@ -146,24 +146,24 @@ Possui autenticação, reservas, controle de horários e histórico de agendamen
 
 <td width="50%" valign="top">
 
-<h4>Portfólio Profissional</h4>
+<h4>HF OS — Portfólio Profissional</h4>
 
 <img src="https://img.shields.io/badge/PUBLICADO-22C55E?style=flat-square" alt="Publicado" />
 
 <br><br>
 
-Portfólio desenvolvido para reunir minha apresentação profissional, projetos, conhecimentos e formas de contato.
+Portfólio interativo inspirado em um sistema operacional, desenvolvido para reunir meu perfil profissional, projetos, tecnologias, currículo e contato.
 
-Também funciona como projeto prático de Front-end e construção da minha identidade profissional.
+Inclui janelas interativas, busca global, terminal e assistente com opção de IA.
 
 <br><br>
 
 <strong>Destaques</strong>
 
 <ul>
-<li>Next.js</li>
+<li>Interface de sistema operacional</li>
 <li>Responsividade</li>
-<li>Identidade visual</li>
+<li>Cloudflare Workers</li>
 </ul>
 
 <a href="https://hf-os.siteshf.workers.dev/">
